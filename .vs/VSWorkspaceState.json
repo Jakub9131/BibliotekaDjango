@@ -1,10 +1,7 @@
 {
   "ExpandedNodes": [
-    "",
-    "\\api",
-    "\\api\\migrations",
-    "\\config"
+    ""
   ],
-  "SelectedNode": "\\api\\serializers.py",
+  "SelectedNode": "\\api",
   "PreviewInSolutionExplorer": false
 }

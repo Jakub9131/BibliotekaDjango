@@ -7,20 +7,12 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:api\\serializers.py||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\api\\migrations\\__init__.py||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:api\\migrations\\__init__.py||{3B902123-F8A7-4915-9F01-361F908088D0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\api\\migrations\\0001_initial.py||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:api\\migrations\\0001_initial.py||{3B902123-F8A7-4915-9F01-361F908088D0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\api\\urls.py||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:api\\urls.py||{3B902123-F8A7-4915-9F01-361F908088D0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\api\\views.py||{3B902123-F8A7-4915-9F01-361F908088D0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:api\\views.py||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\config\\settings.py||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:config\\settings.py||{3B902123-F8A7-4915-9F01-361F908088D0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,8 +22,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "settings.py",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\config\\settings.py",
+              "RelativeDocumentMoniker": "config\\settings.py",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\config\\settings.py",
+              "RelativeToolTip": "config\\settings.py",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-01-04T12:06:52.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "views.py",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\api\\views.py",
+              "RelativeDocumentMoniker": "api\\views.py",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\api\\views.py",
+              "RelativeToolTip": "api\\views.py",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAiwGQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-01-04T12:06:44.568Z"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -40,61 +56,9 @@
               "RelativeDocumentMoniker": "api\\serializers.py",
               "ToolTip": "C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\api\\serializers.py",
               "RelativeToolTip": "api\\serializers.py",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAdAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-01-04T11:29:04.977Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "__init__.py",
-              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\api\\migrations\\__init__.py",
-              "RelativeDocumentMoniker": "api\\migrations\\__init__.py",
-              "ToolTip": "C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\api\\migrations\\__init__.py",
-              "RelativeToolTip": "api\\migrations\\__init__.py",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-01-04T11:26:18.112Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "0001_initial.py",
-              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\api\\migrations\\0001_initial.py",
-              "RelativeDocumentMoniker": "api\\migrations\\0001_initial.py",
-              "ToolTip": "C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\api\\migrations\\0001_initial.py",
-              "RelativeToolTip": "api\\migrations\\0001_initial.py",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-01-04T11:26:15.194Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "urls.py",
-              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\api\\urls.py",
-              "RelativeDocumentMoniker": "api\\urls.py",
-              "ToolTip": "C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\api\\urls.py",
-              "RelativeToolTip": "api\\urls.py",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-01-04T11:24:58.423Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "views.py",
-              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\api\\views.py",
-              "RelativeDocumentMoniker": "api\\views.py",
-              "ToolTip": "C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\api\\views.py",
-              "RelativeToolTip": "api\\views.py",
-              "ViewState": "AgIAAEAAAAAAAAAAAAAAwFMAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-01-04T11:24:27.602Z",
+              "WhenOpened": "2026-01-04T12:06:36.432Z",
               "EditorCaption": ""
             }
           ]

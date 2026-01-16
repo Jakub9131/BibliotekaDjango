@@ -1,0 +1,9 @@
+Przez wiersz poleceń Poweshell w folderze z projektem:
+
+venv\Scripts\activate
+
+pip install -r requirements.txt
+
+python manage.py (nazwa bazy danych w PGAdmin to: bibliotekadjango)
+
+python manage.py runserver

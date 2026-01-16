@@ -34,8 +34,7 @@
               "RelativeToolTip": "config\\settings.py",
               "ViewState": "AgIAAFEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-01-04T12:06:52.038Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-04T12:06:52.038Z"
             },
             {
               "$type": "Document",
@@ -47,8 +46,7 @@
               "RelativeToolTip": "api\\views.py",
               "ViewState": "AgIAAD0AAAAAAAAAAAAiwGQAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-01-04T12:06:44.568Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-04T12:06:44.568Z"
             },
             {
               "$type": "Document",
@@ -58,7 +56,7 @@
               "RelativeDocumentMoniker": "api\\serializers.py",
               "ToolTip": "C:\\Users\\jakub\\source\\repos\\bibliotekadjango\\api\\serializers.py",
               "RelativeToolTip": "api\\serializers.py",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAiwCcAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
               "WhenOpened": "2026-01-04T12:06:36.432Z",
               "EditorCaption": ""
